@@ -6,8 +6,8 @@
       "email": "responder@resqbox.local",
       "role": "responder",
       "sector": "Sector 1 (Command Post)",
-      "passwordHash": "0cb5e6c93b24164514a498a589805381:d5c43bfb14e8d9b57e9a1b7f172c00b8fe401d9bb9dc27d5ae1e63d73cf59c315e82cedefaf6526b25ed4128c9f023a564f830efadaae3716f6cf17d68dd0524",
-      "createdAt": "2026-11-25T10:43:07.482Z"
+      "passwordHash": "a36195a787632571fb8163b20730321d:63a636903ad7d4135bb7ea869894d379546650a4d15bcc764a2e5b3af45000b1d621ed1dad5e4d762ecb7de8de5eb597a464ac27d66a4d899d1c4ffef184845d",
+      "createdAt": "2026-11-25T15:01:19.429Z"
     },
     {
       "id": "usr-citizen-1",
@@ -15,26 +15,8 @@
       "email": "citizen@resqbox.local",
       "role": "citizen",
       "sector": "Sector 2 (Market Square)",
-      "passwordHash": "5e549dc1e3d9c445329a89eefb9690fc:1b52d11048a88c4d46740d0388056dc5f7ab1054a0d83cb7c5d1f10a6d537de19080ef5ba1c0a39e4f5b1277ce0415fc5ed9dfc988cd2861460326c3520105a0",
-      "createdAt": "2026-11-26T10:43:07.482Z"
-    },
-    {
-      "id": "usr-e52713fa",
-      "name": "Riya",
-      "email": "ria.chauhan26@gmail.com",
-      "role": "citizen",
-      "sector": "Sector 1 (North Ridge)",
-      "passwordHash": "8f277c9299415706e700721be3526c56:5d39a18f664c74ca4b6ca2c652a85bd3ebc1f1678cb04fb3eed403fadfbcfaef60579d6e23bd65c05b023802bb320b8694f9c40cf4b427457fa179993acc9009",
-      "createdAt": "2026-11-28T10:50:32.906Z"
-    },
-    {
-      "id": "usr-c0ddfac6",
-      "name": "Yash Raj",
-      "email": "yash@gmail.com",
-      "role": "citizen",
-      "sector": "Sector 3 (Agro Belt)",
-      "passwordHash": "a5cb83fc3aee26dc989088a08f1542c6:a4102bfb0182be0ca9dde3138140e2587af972c0eae565864fef01d7f16f266d946ec437ae436b041a16241f8de7cd35b6e8bc634541fb7ab86b859334ead449",
-      "createdAt": "2026-11-28T14:34:52.532Z"
+      "passwordHash": "36aafabef52ae88379acae31bb383ecb:7aa4364859ce8a866fd0fa0688b3aa12de71d8ab2d76636677eab55d692f8553462d7f5e3af735ee2fef3705eb06dbc79fcfda50ce9e75ded08f80ca8595b772",
+      "createdAt": "2026-11-26T15:01:19.429Z"
     }
   ],
   "sosRequests": [
@@ -47,7 +29,7 @@
       "description": "Water level rose 1.2m near Old Bridge Lane; 4 elderly residents stranded on 2nd floor.",
       "peopleCount": 4,
       "status": "Dispatched",
-      "createdAt": "2026-11-28T10:19:07.482Z"
+      "createdAt": "2026-11-28T14:37:19.429Z"
     },
     {
       "id": "SOS-1041",
@@ -58,7 +40,7 @@
       "description": "Need insulin cold-pack refill and pediatric ORS at Community Auditorium relief wing.",
       "peopleCount": 2,
       "status": "Open",
-      "createdAt": "2026-11-28T09:51:07.482Z"
+      "createdAt": "2026-11-28T14:09:19.429Z"
     },
     {
       "id": "SOS-1039",
@@ -69,7 +51,7 @@
       "description": "35 villagers sheltered at KVK Barn need chlorine tablets and dry rations for evening.",
       "peopleCount": 35,
       "status": "Open",
-      "createdAt": "2026-11-28T08:53:07.482Z"
+      "createdAt": "2026-11-28T13:11:19.429Z"
     },
     {
       "id": "SOS-1036",
@@ -80,95 +62,85 @@
       "description": "Solar inverter trip at Ward B medical tent; spare 12V fuse requested.",
       "peopleCount": 1,
       "status": "Resolved",
-      "createdAt": "2026-11-28T07:33:07.482Z"
+      "createdAt": "2026-11-28T11:51:19.429Z"
     }
   ],
   "shelters": [
     {
-      "id": "sh-1",
-      "name": "Govt. Engineering College Hall A",
-      "sector": "Sector 1 (North Ridge)",
-      "capacity": 250,
-      "occupied": 174,
-      "powerBackup": "15 kVA Solar + Diesel",
+      "id": "shelter-a",
+      "name": "Government Engineering College Hall A",
+      "sector": "Sector 4 (Riverbank)",
+      "capacity": 320,
+      "occupied": 246,
+      "powerBackup": "12-hour solar UPS",
       "waterStatus": "Sufficient",
       "medicalUnit": true
     },
     {
-      "id": "sh-2",
-      "name": "Central Community Auditorium",
+      "id": "shelter-b",
+      "name": "Community Auditorium",
       "sector": "Sector 2 (Market Square)",
       "capacity": 180,
-      "occupied": 162,
-      "powerBackup": "8 kW LiFePO4 Bank",
+      "occupied": 132,
+      "powerBackup": "8-hour battery bank",
       "waterStatus": "Low",
       "medicalUnit": true
     },
     {
-      "id": "sh-3",
-      "name": "Krishi Vigyan Kendra Barn",
+      "id": "shelter-c",
+      "name": "KVK Agro Training Barn",
       "sector": "Sector 3 (Agro Belt)",
       "capacity": 140,
-      "occupied": 68,
-      "powerBackup": "5 kW Solar Microgrid",
+      "occupied": 41,
+      "powerBackup": "Solar backup",
       "waterStatus": "Sufficient",
       "medicalUnit": false
-    },
-    {
-      "id": "sh-4",
-      "name": "High School Block C",
-      "sector": "Sector 4 (Riverbank)",
-      "capacity": 200,
-      "occupied": 189,
-      "powerBackup": "Portable Generator",
-      "waterStatus": "Critical",
-      "medicalUnit": true
     }
   ],
   "medicalSupplies": [
     {
-      "id": "med-1",
-      "name": "WHO Oral Rehydration Salts (ORS)",
+      "id": "med-ors",
+      "name": "WHO ORS Sachets",
       "category": "Hydration",
-      "quantity": 640,
-      "unit": "packets",
-      "minThreshold": 200,
+      "quantity": 240,
+      "unit": "sachets",
+      "minThreshold": 50,
       "coldChain": false
     },
     {
-      "id": "med-2",
-      "name": "Sterile Compression Bandages",
-      "category": "Trauma",
-      "quantity": 185,
-      "unit": "rolls",
-      "minThreshold": 100,
-      "coldChain": false
-    },
-    {
-      "id": "med-3",
-      "name": "Polyvalent Anti-Snake Venom",
-      "category": "Toxicology",
-      "quantity": 14,
+      "id": "med-insulin",
+      "name": "Insulin Rapid Acting",
+      "category": "Emergency Medicine",
+      "quantity": 36,
       "unit": "vials",
-      "minThreshold": 12,
+      "minThreshold": 20,
       "coldChain": true
     },
     {
-      "id": "med-4",
-      "name": "Chlorine Water Purification Tablets",
-      "category": "Sanitation",
-      "quantity": 1450,
-      "unit": "tablets",
-      "minThreshold": 500,
+      "id": "med-tourniquet",
+      "name": "Combat Tourniquets",
+      "category": "Trauma",
+      "quantity": 48,
+      "unit": "units",
+      "minThreshold": 30,
       "coldChain": false
     },
     {
-      "id": "med-5",
-      "name": "Insulin & Tetanus Cold Pack",
-      "category": "Essential Rx",
-      "quantity": 32,
-      "unit": "vials",
-      "minThreshold": 25,
+      "id": "med-iv",
+      "name": "IV Fluid Ringer Lactate",
+      "category": "Resuscitation",
+      "quantity": 72,
+      "unit": "bags",
+      "minThreshold": 40,
+      "coldChain": false
+    },
+    {
+      "id": "med-antivenom",
+      "name": "Polyvalent Anti-venom",
+      "category": "Toxicology",
+      "quantity": 12,
+      "unit": "doses",
+      "minThreshold": 8,
       "coldChain": true
     }
   ],
@@ -177,82 +149,50 @@
     "title": "FLASH FLOOD ADVISORY — RIVERBANK SECTOR 4",
     "message": "Upstream spillway release active. Citizens near Sector 4 must relocate to Govt. Engineering College Hall A. Local Mesh SSID: ResQBox-Emergency-5G remains online 24/7.",
     "severity": "warning",
-    "issuedAt": "2026-11-28T10:08:07.482Z",
+    "issuedAt": "2026-11-28T14:26:19.429Z",
     "issuedBy": "Dr. Aarav Sharma (Node Admin)"
   },
   "ecoMode": false,
   "simulatedClientsOffset": 0,
   "resourceViews": {
-    "emg-flood-sop": 412,
-    "emg-quake-sop": 289,
-    "emg-cyclone-prep": 196,
-    "med-bleeding-cpr": 534,
-    "med-waterborne": 378,
-    "med-snakebite": 245,
-    "agr-flood-soil": 214,
-    "agr-pest-blight": 163,
-    "agr-livestock": 149,
-    "edu-physics-circuits": 318,
-    "edu-mesh-networking": 405,
-    "edu-disaster-literacy": 267
+    "emerg-flood": 842,
+    "emerg-first-aid": 715,
+    "health-trauma": 1034,
+    "health-ors": 629,
+    "agri-rice": 487,
+    "agri-ipm": 356,
+    "edu-ncert": 1288,
+    "edu-network": 934
   },
   "activities": [
-    {
-      "id": "act-1795876492532",
-      "type": "auth",
-      "message": "New citizen registered: Yash Raj",
-      "sector": "Sector 3 (Agro Belt)",
-      "timestamp": "2026-11-28T14:34:52.532Z"
-    },
-    {
-      "id": "act-1795863065584",
-      "type": "system",
-      "message": "High-Performance Mesh Mode restored",
-      "sector": "Pi Node-01",
-      "timestamp": "2026-11-28T10:51:05.584Z"
-    },
-    {
-      "id": "act-1795863063449",
-      "type": "system",
-      "message": "Solar Eco Mode enabled (CPU capped 1.5 GHz, Wi-Fi TX balanced)",
-      "sector": "Pi Node-01",
-      "timestamp": "2026-11-28T10:51:03.449Z"
-    },
-    {
-      "id": "act-1795863032906",
-      "type": "auth",
-      "message": "New citizen registered: Riya",
-      "sector": "Sector 1 (North Ridge)",
-      "timestamp": "2026-11-28T10:50:32.906Z"
-    },
     {
       "id": "act-1",
       "type": "sos",
       "message": "Rescue boat team dispatched to SOS-1042 (Old Bridge Lane)",
       "sector": "Sector 4",
-      "timestamp": "2026-11-28T10:31:07.482Z"
+      "timestamp": "2026-11-28T14:49:19.429Z"
     },
     {
       "id": "act-2",
       "type": "download",
       "message": "18 citizen phones synced WHO-FieldMed-Core.zim offline pack",
       "sector": "Sector 2",
-      "timestamp": "2026-11-28T10:14:07.482Z"
+      "timestamp": "2026-11-28T14:32:19.429Z"
     },
     {
       "id": "act-3",
       "type": "system",
       "message": "Solar MPPT charge controller stabilized at 86% battery reserve",
       "sector": "Pi Node-01",
-      "timestamp": "2026-11-28T09:56:07.482Z"
+      "timestamp": "2026-11-28T14:14:19.429Z"
     },
     {
       "id": "act-4",
       "type": "auth",
       "message": "Sector 3 Agro Volunteer logged in via local captive portal",
       "sector": "Sector 3",
-      "timestamp": "2026-11-28T09:29:07.482Z"
+      "timestamp": "2026-11-28T13:47:19.429Z"
     }
   ],
-  "bootTimeMs": 1795810507482
+  "bootTimeMs": 1795825999429
 }
