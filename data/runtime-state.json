@@ -26,6 +26,15 @@
       "sector": "Sector 1 (North Ridge)",
       "passwordHash": "8f277c9299415706e700721be3526c56:5d39a18f664c74ca4b6ca2c652a85bd3ebc1f1678cb04fb3eed403fadfbcfaef60579d6e23bd65c05b023802bb320b8694f9c40cf4b427457fa179993acc9009",
       "createdAt": "2026-11-28T10:50:32.906Z"
+    },
+    {
+      "id": "usr-c0ddfac6",
+      "name": "Yash Raj",
+      "email": "yash@gmail.com",
+      "role": "citizen",
+      "sector": "Sector 3 (Agro Belt)",
+      "passwordHash": "a5cb83fc3aee26dc989088a08f1542c6:a4102bfb0182be0ca9dde3138140e2587af972c0eae565864fef01d7f16f266d946ec437ae436b041a16241f8de7cd35b6e8bc634541fb7ab86b859334ead449",
+      "createdAt": "2026-11-28T14:34:52.532Z"
     }
   ],
   "sosRequests": [
@@ -188,6 +197,13 @@
     "edu-disaster-literacy": 267
   },
   "activities": [
+    {
+      "id": "act-1795876492532",
+      "type": "auth",
+      "message": "New citizen registered: Yash Raj",
+      "sector": "Sector 3 (Agro Belt)",
+      "timestamp": "2026-11-28T14:34:52.532Z"
+    },
     {
       "id": "act-1795863065584",
       "type": "system",
